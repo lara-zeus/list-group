@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://larazeus.com"><img src="https://larazeus.com/images/lara-zeus-list-group.webp" /></a>
+<a href="https://larazeus.com"><img src="https://larazeus.com/images/lara-zeus-list-group.webp?v=1" /></a>
 </p>
 
 <h4 align="center">Infolist layout component to group items with links, icons and badges.</h4>
