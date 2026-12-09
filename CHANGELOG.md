@@ -2,6 +2,14 @@
 
 All notable changes to `List Group` will be documented in this file
 
+## 3.1.1 - 2026-12-09
+
+### What's Changed
+
+* Bump stefanzweifel/changelog-updater-action from 1.12.0 to 1.13.3 by @dependabot[bot] in https://github.com/lara-zeus/list-group/pull/19
+
+**Full Changelog**: https://github.com/lara-zeus/list-group/compare/3.1.0...3.1.1
+
 ## 3.0.0 - 2026-03-10
 
 Support filament 5
